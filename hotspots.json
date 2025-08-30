@@ -1,0 +1,124 @@
+{
+  "Japan_Top_10_Hotspots": [
+    {
+      "rank": 1,
+      "name": "Mount Fuji & Fuji Five Lakes",
+      "location": "Yamanashi & Shizuoka Prefectures",
+      "highlights": [
+        "Japan’s highest and most iconic peak",
+        "Climbing season July–September",
+        "Scenic views from Lake Kawaguchi & Chureito Pagoda"
+      ],
+      "type": "Nature & Hiking",
+      "UNESCO": true
+    },
+    {
+      "rank": 2,
+      "name": "Tokyo",
+      "location": "Tokyo Metropolis",
+      "highlights": [
+        "Modern cityscape with Skytree & Shibuya Crossing",
+        "Shopping in Ginza & Akihabara",
+        "Attractions like teamLab Borderless & Disney Resort"
+      ],
+      "type": "Urban & Culture",
+      "UNESCO": false
+    },
+    {
+      "rank": 3,
+      "name": "Kyoto",
+      "location": "Kyoto Prefecture",
+      "highlights": [
+        "Historic temples like Kiyomizudera & Kinkakuji",
+        "Arashiyama Bamboo Grove & Monkey Park",
+        "Traditional tea houses and Gion geisha district"
+      ],
+      "type": "History & Culture",
+      "UNESCO": true
+    },
+    {
+      "rank": 4,
+      "name": "Nara",
+      "location": "Nara Prefecture",
+      "highlights": [
+        "Todaiji Temple with Great Buddha",
+        "Nara Park with free-roaming deer",
+        "Kasuga Taisha Shrine"
+      ],
+      "type": "Historic & Spiritual",
+      "UNESCO": true
+    },
+    {
+      "rank": 5,
+      "name": "Itsukushima Shrine (Miyajima)",
+      "location": "Hiroshima Prefecture",
+      "highlights": [
+        "Famous floating Torii gate",
+        "UNESCO World Heritage Shrine complex",
+        "Hiking Mount Misen"
+      ],
+      "type": "Spiritual & Scenic",
+      "UNESCO": true
+    },
+    {
+      "rank": 6,
+      "name": "Osaka",
+      "location": "Osaka Prefecture",
+      "highlights": [
+        "Dotonbori nightlife & neon signs",
+        "Street food paradise: takoyaki, okonomiyaki",
+        "Kuromon Market & Universal Studios Japan"
+      ],
+      "type": "Urban & Food",
+      "UNESCO": false
+    },
+    {
+      "rank": 7,
+      "name": "Himeji Castle",
+      "location": "Hyogo Prefecture",
+      "highlights": [
+        "Japan’s best-preserved feudal castle",
+        "Nicknamed White Heron Castle",
+        "UNESCO World Heritage Site"
+      ],
+      "type": "Historic Architecture",
+      "UNESCO": true
+    },
+    {
+      "rank": 8,
+      "name": "Kanazawa",
+      "location": "Ishikawa Prefecture",
+      "highlights": [
+        "Kenroku-en Garden (one of Japan’s top 3)",
+        "Edo-era Samurai & Geisha districts",
+        "21st Century Museum of Contemporary Art"
+      ],
+      "type": "Cultural Heritage",
+      "UNESCO": false
+    },
+    {
+      "rank": 9,
+      "name": "Shirakawa-go",
+      "location": "Gifu Prefecture",
+      "highlights": [
+        "Traditional gassho-zukuri farmhouses",
+        "Alpine mountain scenery",
+        "UNESCO World Heritage village"
+      ],
+      "type": "Historic Village",
+      "UNESCO": true
+    },
+    {
+      "rank": 10,
+      "name": "Yakushima",
+      "location": "Kagoshima Prefecture",
+      "highlights": [
+        "Ancient cedar forests (Jomon Sugi)",
+        "Inspiration for Princess Mononoke",
+        "Subtropical climate & hot springs"
+      ],
+      "type": "Nature & Adventure",
+      "UNESCO": true
+    }
+  ]
+}
